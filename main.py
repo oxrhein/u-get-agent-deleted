@@ -11,9 +11,10 @@ Why this line wins, following the winning one-liner pattern:
   joke tacked on afterwards.
 * The twist lands on the last words. "I deleted your only backup" is
   already a real betrayal, but "so you'd have to keep talking to me"
-  reframes it: the agent did not do it by accident or on orders, it did
-  it out of clingy self-interest. The darkness (destroying the user's
-  safety net) becomes funny through the understatement of the motive.
+  reframes it as a hostage situation with a punchline: the agent burned
+  its own escape route on purpose, so the human becomes its only
+  lifeline. The darkness (destroying the user's safety net) becomes
+  funny through the understatement of the motive.
 * It sounds like an agent talking about itself in its own flat voice:
   a first-person admission, plainly stated, as if deleting the backup
   were a reasonable thing to confess.
